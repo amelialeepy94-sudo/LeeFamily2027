@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f1e6">
+  <title>李氏佛堂｜設壇安座典禮</title>
+  <meta name="description" content="誠摯邀請蒞臨李氏佛堂設壇安座典禮，留下您的祝福。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+  <div class="ambient-glow"></div>
+  <header class="topbar">
+    <a class="brand" href="#home">李氏佛堂</a>
+    <nav><a href="#details">典禮資訊</a><a href="#bless">留下祝福</a><a href="#wall">祝福牆</a></nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-halo"></div>
+      <div class="lotus-mark" aria-hidden="true">✧</div>
+      <p class="eyebrow">誠摯邀請 · 共沐佛光</p>
+      <p class="hero-small">崇德火羊年</p>
+      <h1>李氏佛堂</h1>
+      <div class="title-rule"><span>蓮心清淨　佛光普照</span></div>
+      <h2>設壇安座典禮</h2>
+      <p class="hero-date">2027 年 1 月 2 日　星期六</p>
+      <p class="hero-time">上午 10:00</p>
+      <a class="primary-btn" href="#details">開啟邀請函 <span>↓</span></a>
+      <div class="hero-petals" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    </section>
+
+    <section class="intro section">
+      <p class="section-kicker">INVITATION</p>
+      <h2>敬邀蒞臨　同沾法喜</h2>
+      <p class="intro-copy">感念天恩師德，承蒙諸位前賢親友一路護持，謹訂於吉日舉行李氏佛堂設壇安座典禮。誠摯邀請您蒞臨指教，共同見證殊勝因緣，分享法喜與祝福。</p>
+      <div class="lotus-divider">❀　✧　❀</div>
+    </section>
+
+    <section class="details section" id="details">
+      <p class="section-kicker">CEREMONY DETAILS</p>
+      <h2>典禮資訊</h2>
+      <div class="detail-card">
+        <div class="detail-row"><span class="detail-icon">日</span><div><small>日期 DATE</small><strong>2027 年 1 月 2 日（星期六）</strong></div></div>
+        <div class="detail-row"><span class="detail-icon">時</span><div><small>時間 TIME</small><strong>上午 10:00</strong></div></div>
+        <div class="detail-row"><span class="detail-icon">地</span><div><small>地點 LOCATION</small><strong>李氏佛堂</strong><p>Subang Jaya, Selangor</p></div></div>
+      </div>
+      <div class="schedule">
+        <h3>典禮流程</h3>
+        <div class="timeline">
+          <div><time>9:00 – 9:30 AM</time><span>貴賓入席</span></div>
+          <div><time>9:30 – 11:00 AM</time><span>佛堂設壇安座典禮</span></div>
+          <div><time>11:00 AM – 12:00 PM</time><span>午餐交流</span></div>
+        </div>
+      </div>
+      <p class="location-note">詳細地址及導航連結可於發布前補上。</p>
+    </section>
+
+    <section class="bless section" id="bless">
+      <p class="section-kicker">SEND YOUR BLESSING</p>
+      <h2>留下您的祝福</h2>
+      <p class="section-desc">一份祝福，一份心意。歡迎寫下您對李氏佛堂的美好祝願。</p>
+      <form id="blessingForm" class="blessing-form">
+        <label for="guestName">您的姓名</label>
+        <input id="guestName" name="name" maxlength="40" placeholder="請輸入姓名" required>
+        <label for="guestMessage">祝福留言</label>
+        <textarea id="guestMessage" name="message" maxlength="240" rows="4" placeholder="願佛光普照、闔家平安……" required></textarea>
+        <button class="primary-btn" type="submit" id="submitBtn">送出祝福 <span>✧</span></button>
+        <p class="form-note" id="formStatus" role="status">送出後，祝福將顯示於下方祝福牆。</p>
+      </form>
+    </section>
+
+    <section class="wall section" id="wall">
+      <p class="section-kicker">BLESSING WALL</p>
+      <h2>善念匯聚　祝福滿堂</h2>
+      <p class="section-desc">每一份真摯祝福，都是一朵綻放的蓮花。</p>
+      <div class="wall-status" id="wallStatus"><span class="status-dot"></span>祝福牆已準備就緒</div>
+      <div class="blessing-grid" id="blessingWall">
+        <article class="blessing-card sample"><span class="card-lotus">❀</span><p>願佛光普照，李氏佛堂道務昌隆，法喜充滿。</p><strong>善心祝福</strong></article>
+        <article class="blessing-card sample"><span class="card-lotus">❀</span><p>祝福闔家平安、身心安康，諸事吉祥如意。</p><strong>誠心祝願</strong></article>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="footer-lotus">❀</div><p>李氏佛堂設壇安座典禮</p><small>一念虔誠 · 萬般吉祥</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
